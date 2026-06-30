@@ -1,0 +1,30 @@
+# --- PyTorch (CPU-only) -----------------------------------------------------
+# sentence-transformers pulls in torch. The default PyPI wheel is the large
+# CUDA build, which can exceed Streamlit Community Cloud's build/memory limits.
+# Pin the CPU-only wheel index so a lightweight build is installed.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2.0
+
+# Scraping
+requests>=2.31.0
+praw>=7.7.1
+
+# NLP & Embeddings
+vaderSentiment>=3.3.2
+sentence-transformers>=2.2.2
+
+# LLM Provider
+groq>=0.11.0
+
+# Vector Database
+chromadb>=0.5.0
+
+# Frontend UI
+streamlit>=1.36.0
+pandas>=2.0.0
+plotly>=5.20.0
+wordcloud>=1.9.3
+matplotlib>=3.8.0
+
+# Environment
+python-dotenv>=1.0.0

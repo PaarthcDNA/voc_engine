@@ -1,0 +1,14 @@
+# Environment / secrets
+.env
+.streamlit/secrets.toml
+
+# Virtual environment
+venv/
+.venv/
+
+# Local data & ChromaDB persistent storage
+data/
+
+# Python cache
+__pycache__/
+*.pyc
